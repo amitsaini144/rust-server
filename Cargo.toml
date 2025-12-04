@@ -4,5 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+argon2 = "0.5.3"
+diesel = { version = "2.3.3", features = ["postgres", "r2d2"] }
 dotenvy = "0.15.7"
 rouille = "3.6.2"
+serde = "1.0.228"
+thiserror = "2.0.17"
